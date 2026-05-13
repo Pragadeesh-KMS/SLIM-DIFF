@@ -1,0 +1,9 @@
+{
+  "exact_match_rate": 0.4915,
+  "syntax_valid_rate": 0.5847,
+  "mean_char_similarity": 0.8912,
+  "mean_token_overlap": 0.8481,
+  "mean_reward": 0.6323,
+  "n": 118,
+  "mean_input_tokens": 234.9
+}

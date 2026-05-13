@@ -1,0 +1,51 @@
+{
+  "description": "Paired tests on the same code_num items. McNemar exact two-sided tests discordant pairs only (appropriate for paired binary outcomes).",
+  "comparisons": [
+    {
+      "label": "Stable-DiffCoder base vs LoRA",
+      "model_a": "stable_diffcoder_base",
+      "model_b": "stable_diffcoder_ft",
+      "n_paired_execution": 2003,
+      "mcnemar_execution_pass": {
+        "test": "McNemar exact (two-sided)",
+        "b_a1_b0": 12,
+        "c_a0_b1": 1567,
+        "n_discordant": 1579,
+        "p_two_sided": 0.0,
+        "p_two_sided_log10": -445.339947395687
+      },
+      "n_paired_strict_canonical": 2003,
+      "mcnemar_strict_line_canonical_match": {
+        "test": "McNemar exact (two-sided)",
+        "b_a1_b0": 19,
+        "c_a0_b1": 1056,
+        "n_discordant": 1075,
+        "p_two_sided": 1.392636781272663e-283,
+        "p_two_sided_log10": -282.8561621387505
+      }
+    },
+    {
+      "label": "DiffuCoder base vs LoRA",
+      "model_a": "diffucoder_base",
+      "model_b": "diffucoder_ft",
+      "n_paired_execution": 2002,
+      "mcnemar_execution_pass": {
+        "test": "McNemar exact (two-sided)",
+        "b_a1_b0": 7,
+        "c_a0_b1": 1783,
+        "n_discordant": 1790,
+        "p_two_sided": 0.0,
+        "p_two_sided_log10": -519.4785163583936
+      },
+      "n_paired_strict_canonical": 2002,
+      "mcnemar_strict_line_canonical_match": {
+        "test": "McNemar exact (two-sided)",
+        "b_a1_b0": 0,
+        "c_a0_b1": 1663,
+        "n_discordant": 1663,
+        "p_two_sided": 0.0,
+        "p_two_sided_log10": -500.31185279353673
+      }
+    }
+  ]
+}

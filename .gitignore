@@ -1,0 +1,12 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+*.log
+.DS_Store
+
+slim_did_checkpoints/
+slim_did_v2_ckpts/

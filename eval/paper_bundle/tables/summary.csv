@@ -1,0 +1,7 @@
+model_key,display_name,n_rows,n_scored,n_rows_missing_nonempty_repaired_program,execution_pass_rate,execution_pass_wilson_low,execution_pass_wilson_high,exact_match_rate,exact_match_wilson_low,exact_match_wilson_high,syntax_valid_rate,syntax_valid_wilson_low,syntax_valid_wilson_high,strict_line_canonical_match_rate,strict_line_canonical_wilson_low,strict_line_canonical_wilson_high,mean_input_tokens,mean_output_tokens,mean_char_similarity,mean_token_overlap
+stable_diffcoder_base,Stable-DiffCoder-8B (base),2004,2003,2003,0.182227,0.165934,0.199736,0.407389,0.386068,0.429064,0.182227,0.165934,0.199736,0.407389,0.386068,0.429064,576.16,22.44,0.9076,0.8295
+stable_diffcoder_ft,Stable-DiffCoder-8B + LoRA,2004,2003,2003,0.958562,0.94892,0.966448,0.925112,0.912754,0.935843,0.958562,0.94892,0.966448,0.925112,0.912754,0.935843,576.16,22.44,0.9918,0.9873
+diffucoder_base,DiffuCoder-7B (base),2004,2003,2003,0.023465,0.017692,0.031062,0.0,0.0,0.001914,0.023465,0.017692,0.031062,0.0,0.0,0.001914,507.06,27.4,0.4329,0.4467
+diffucoder_ft,DiffuCoder-7B + LoRA,2004,2002,2002,0.910589,0.897291,0.922315,0.830669,0.813611,0.846461,0.910589,0.897291,0.922315,0.830669,0.813611,0.846461,507.02,27.39,0.9787,0.9651
+qwen25_coder,Qwen2.5-Coder-7B-Instruct,2004,2004,2004,0.973553,0.96557,0.979724,0.873752,0.858492,0.887583,0.973553,0.96557,0.979724,0.873752,0.858492,0.887583,664.0,13.24,0.975,0.9642
+seed_coder,Seed-Coder-8B-Instruct,2004,2004,2004,0.984032,0.977545,0.988667,0.899701,0.885774,0.912098,0.984032,0.977545,0.988667,0.899701,0.885774,0.912098,719.52,13.56,0.9784,0.9683
